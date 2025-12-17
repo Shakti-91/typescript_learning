@@ -1,0 +1,7 @@
+# Essential for TypeScript project
+dist/
+node_modules/
+.vscode/
+.DS_Store
+# Line ending normalization (Windows)
+*.json text eol=crlf
